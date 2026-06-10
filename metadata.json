@@ -1,0 +1,6 @@
+{
+  "name": "Campus Whispers",
+  "description": "An anonymous sharing board and safety platform for after-hours college secrets, midnight epiphanies, and campus crushes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
